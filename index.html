@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Troya Revestimientos y Pisos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #141414;
+      --bg-card: #1f1f1f;
+      --gold: #c9972c;
+      --gold-light: #e0b454;
+      --beige: #f2ebe1;
+      --text-light: #f5f2ed;
+      --text-muted: #b5afa6;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      background-color: var(--bg-dark);
+      color: var(--text-light);
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      border-bottom: 1px solid #2a2a2a;
+      position: sticky;
+      top: 0;
+      background-color: rgba(20, 20, 20, 0.95);
+      backdrop-filter: blur(6px);
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 1.2rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      color: var(--gold);
+      text-transform: uppercase;
+    }
+
+    .logo span {
+      color: var(--text-light);
+      font-weight: 300;
+    }
+
+    nav a {
+      color: var(--text-light);
+      text-decoration: none;
+      margin-left: 24px;
+      font-size: 0.9rem;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--gold);
+    }
+
+    .hero {
+      padding: 90px 8% 80px;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .hero h1 {
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      font-weight: 700;
+      margin-bottom: 20px;
+      line-height: 1.2;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      color: var(--text-muted);
+      font-size: 1.05rem;
+      margin-bottom: 35px;
+    }
+
+    .btn {
+      display: inline-block;
+      background-color: var(--gold);
+      color: #141414;
+      padding: 14px 32px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      letter-spacing: 0.5px;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    .btn:hover {
+      background-color: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    section {
+      padding: 70px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+      color: var(--beige);
+    }
+
+    .section-subtitle {
+      text-align: center;
+      color: var(--text-muted);
+      margin-bottom: 45px;
+      font-size: 0.95rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 24px;
+      max-width: 1150px;
+      margin: 0 auto;
+    }
+
+    .card {
+      background-color: var(--bg-card);
+      border: 1px solid #2e2e2e;
+      border-radius: 10px;
+      padding: 28px 24px;
+      transition: border-color 0.3s;
+    }
+
+    .card:hover {
+      border-color: var(--gold);
+    }
+
+    .card h3 {
+      color: var(--gold);
+      font-size: 1.15rem;
+      margin-bottom: 10px;
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    .how-it-works {
+      background-color: #191919;
+      border-top: 1px solid #2a2a2a;
+      border-bottom: 1px solid #2a2a2a;
+    }
+
+    .step-number {
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 8px;
+    }
+
+    .cta-box {
+      background: linear-gradient(135deg, #24211b, #1a1a1a);
+      border: 1px solid var(--gold);
+      border-radius: 12px;
+      max-width: 850px;
+      margin: 0 auto;
+      padding: 50px 30px;
+      text-align: center;
+    }
+
+    .cta-box h2 {
+      font-size: 1.7rem;
+      margin-bottom: 14px;
+      color: var(--beige);
+    }
+
+    .cta-box p {
+      color: var(--text-muted);
+      margin-bottom: 28px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 8%;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid #2a2a2a;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+      nav a {
+        margin: 0 10px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">Troya <span>Revestimientos</span></div>
+    <nav>
+      <a href="#productos">Qué hacemos</a>
+      <a href="#como-trabajamos">Cómo trabajamos</a>
+      <a href="#contacto">Visitas</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Renová tus ambientes <span>sin lío de obra</span></h1>
+      <p>
+        Revestimientos, pisos y aberturas con colocación incluida. No tenemos showroom:
+        vamos directo a tu casa en <strong>Ramos Mejía</strong> y <strong>San Justo</strong> con los muestreos,
+        medimos y te dejamos el presupuesto armado.
+      </p>
+      <a class="btn" href="https://wa.me/5491100000000?text=Hola!%20Quiero%20coordinar%20una%20visita%20t%C3%A9cnica%20para%20presupuesto." target="_blank">
+        Coordinar visita por WhatsApp
+      </a>
+    </section>
+
+    <section id="productos">
+      <h2 class="section-title">Qué colocamos</h2>
+      <p class="section-subtitle">Materiales + mano de obra. Nos encargamos de todo de principio a fin.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Wall Panels</h3>
+          <p>Paneles acanalados para darle textura y calidez a livings, dormitorios o locales.</p>
+        </div>
+        <div class="card">
+          <h3>Placas Símil Mármol</h3>
+          <p>Placas lisas con terminación elegante, fáciles de limpiar y perfectas para renovar rápido.</p>
+        </div>
+        <div class="card">
+          <h3>Antihumedad y Cielorrasos</h3>
+          <p>Placas antihumedad, piedra ecológica y cielorrasos de PVC para olvidarte de los problemas de pared.</p>
+        </div>
+        <div class="card">
+          <h3>Pisos Vinílicos SPC y Aberturas</h3>
+          <p>Pisos resistentes al agua y al tránsito diario, y ahora también sumamos aberturas para tus proyectos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="como-trabajamos" class="how-it-works">
+      <h2 class="section-title">Cómo trabajamos</h2>
+      <p class="section-subtitle">Así de simple, sin vueltas y sin moverte de tu casa.</p>
+      <div class="grid">
+        <div class="card">
+          <div class="step-number">01</div>
+          <h3>Coordinamos el día</h3>
+          <p>Nos escribís por WhatsApp y arreglamos un horario que te quede cómodo.</p>
+        </div>
+        <div class="card">
+          <div class="step-number">02</div>
+          <h3>Visita técnica y presupuesto</h3>
+          <p>Vamos al domicilio, tomamos medidas reales, ves los materiales en tu luz y te pasamos el presupuesto en la visita.</p>
+        </div>
+        <div class="card">
+          <div class="step-number">03</div>
+          <h3>Instalación completa</h3>
+          <p>Nuestro equipo coloca todo para que vos no tengas que preocuparte por nada.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto">
+      <div class="cta-box">
+        <h2>¿Querés ver cómo quedaría en tu espacio?</h2>
+        <p>Escribinos y coordinamos una visita técnica en Ramos Mejía o San Justo.</p>
+        <a class="btn" href="https://wa.me/5491128186680?text=Hola!%20Me%20gustar%C3%ADa%20coordinar%20una%20visita%20t%C3%A9cnica." target="_blank">
+          Hablar por WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Troya Revestimientos y Pisos — Ramos Mejía &amp; San Justo, Buenos Aires.</p>
+  </footer>
+
+</body>
+</html>
